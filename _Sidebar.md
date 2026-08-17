@@ -10,4 +10,4 @@
 
 ---
 
-[Visit the canonical Aether website](https://ai-aarti.com/)
+[Visit the canonical Aether website](https://aether.ai-aarti.com/)
